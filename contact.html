@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - ENHYPEN</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Members</a></li>
+                <li><a href="discography.html">Discography</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li>
+                    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+                        ☀️
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Added Hero Section like index.html -->
+        <section class="hero">
+            <div class="container">
+                <section class="page-hero contact-hero">
+                    <h1>Contact ENHYPEN</h1>
+                    <p>Send your messages and support to our artists</p>
+                    <p>Connect with ENHYPEN through official channels and fan messages</p>
+                </section>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="contact-form">
+                <form id="fan-contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="support">Fan Support</option>
+                            <option value="message">Message to Members</option>
+                            <option value="website">Website Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="member">Choose Member *</label>
+                        <select id="member" name="member">
+                            <option value="">Select a member</option>
+							<option value="all">ALL</option>
+							<option value="jungwon">JUNGWON</option>
+                            <option value="heeseung">HEESEUNG</option>
+                            <option value="jay">JAY</option>
+                            <option value="jake">JAKE</option>
+                            <option value="sunghoon">SUNGHOON</option>
+                            <option value="sunoo">SUNOO</option>
+                            <option value="ni_ki">NI-KI</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Write your message to ENHYPEN..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message to ENHYPEN</button>
+                </form>
+            </div>
+
+            <div class="text-center mt-2">
+                <h2>Official Channels</h2>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <h3>Weverse</h3>
+                        <p>Official fan community</p>
+                        <p><strong>@ENHYPEN</strong></p>
+                    </div>
+                    <div class="video-item">
+                        <h3>YouTube</h3>
+                        <p>Music videos and content</p>
+                        <p><strong>ENHYPEN</strong></p>
+                    </div>
+                    <div class="video-item">
+                        <h3>X</h3>
+                        <p>Latest updates</p>
+                        <p><strong>@ENHYPEN_OFFICIAL</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year">2025</span> ENHYPEN Fan Website. This is Damiaa's fan-made site for educational purposes.</p>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@ENHYPENOFFICIAL">YouTube</a> • 
+                <a href="https://x.com/ENHYPEN">X</a> •
+                <a href="https://www.instagram.com/enhypen/">Instagram</a> • 
+                <a href="https://weverse.io/enhypen/highlight">Weverse</a>
+            </div>
+            <p>BELIFT LAB • HYBE LABELS</p>
+        </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
